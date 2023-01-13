@@ -1,4 +1,4 @@
-# 3.0 On Board Computer (OBC)
+# On Board Computer (OBC)
 
 The On-Board Computer (OBC) employed in CubeSat Educational Kit (Ecube) is ARM cortex Nodemcu. Its specifications are presented.
 The Ecube On-Board Computer (OBC) development environment and the setting way are introduced.
@@ -23,7 +23,7 @@ With the ESP8266, you can control inputs and outputs as you would do with an Ard
 ***
 
 
-# 3.0 On Board Computer (OBC)
+# On Board Computer (OBC)
 ## ESP8266 Technical Data
 *Processor: L106 32-bit RISC microprocessor core based on the Tensilica Diamond Standard 106Micro running at 80 or 160 MHz
 * Memory:
@@ -53,13 +53,13 @@ With the ESP8266, you can control inputs and outputs as you would do with an Ard
 
 ***
 
-# 3.1 System Block Diagram
+# System Block Diagram
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
 
 ***
 
-# 3.2 Communication Protocol Inter-Integrated Circuit(I2C protocol)
+# Communication Protocol Inter-Integrated Circuit(I2C protocol)
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/16.png)
 The GY271, GY521, and BMP 180 sensors installed in Ecube are equipped with a Geomagnetic sensor, gyro sensor, acceleration, and Barometric Pressure sensor. GY521 is used to measure gyro and acceleration data. BMP180 is designed to accurately measure atmospheric pressure. Atmospheric pressure varies with both weather and altitude. Geomagnetic sensor: Sensor that measures the state of geomagnetism of each airframe axis.
 Angular velocity sensor: A sensor that detects the satellite's angular velocity. it is possible to measure the angular momentum around each axis.
@@ -75,7 +75,7 @@ The serial clock(SCL) is basically supplied from the master. the slave input and
 ***
 
 
-# 3.3 Communication Protocol Universal Asynchronous Receiver Transmitter(UART Protocol)
+# Communication Protocol Universal Asynchronous Receiver Transmitter(UART Protocol)
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/18.png)
 
@@ -85,7 +85,7 @@ UART is a method of transmitting and receiving data in synchronization with the 
 
 ***
 
-# 3.4.1 Interfacing with GY521
+# Interfacing with GY521
 
 The (GY521)MPU-6050 IMU (Inertial Measurement Unit) is a 3-axis accelerometer and 3-axis gyroscope sensor. The accelerometer measures the gravitational acceleration and the gyroscope measures the rotational velocity. Additionally, this module also measures temperature. This sensor is ideal to determine the orientation of a moving object.
 
