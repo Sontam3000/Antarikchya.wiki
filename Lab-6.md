@@ -5,3 +5,17 @@ The Ecube On-Board Computer (OBC) development environment and the setting way ar
 The primary programming skills and way of programming thinking are presented and practiced.
 
 ![image](https://raw.githubusercontent.com/Sontam3000/Antarikchya/main/photos/oiewjflks.png)
+
+...
+
+3.0 On Board Computer (OBC)
+
+Introducing the ESP8266 NodeMCU
+The ESP8266 is a low-cost Wi-Fi chip developed by Espressif Systems.
+It can be used as a standalone device, or as a UART to Wi-Fi adaptor to allow other microcontrollers to connect to a Wi-Fi network. For example, you can connect an ESP8266 to an Arduino to add Wi-Fi capabilities to your Arduino board. The most practical application is using it as a standalone device.
+With the ESP8266, you can control inputs and outputs as you would do with an Arduino, but with Wi-Fi capabilities. This means you can bring your projects online, which is great for home automation and internet of things applications. Why is the ESP8266 so popular? Mainly for the following reasons:
+* Low-cost: you can get ESP8266 boards starting at $3 (or less) depending on the model.
+* Low-power: the ESP8266 consumes very little power when compared with other microcontrollers and can even go into deep sleep mode to consume less power;
+* Wi-Fi: the ESP8266 can generate its own Wi-Fi network (access point) or connect to other Wi-Fi networks (station) to get access to the internet. This means the ESP8266 can access online services to make HTTP requests or save data to the cloud, for example. It can also act as a web server so that you can access it using a web browser and be able to control and monitor your boards remotely.
+* Compatible with the Arduino “programming language”: those that are already familiar with programming the Arduino board, were happy to know that they can program the ESP8266 in the Arduino style.
+* Compatible with MicroPython: you can program the ESP8266 with MicroPython firmware, which is a re-implementation of Python 3 targeted for microcontrollers and embedded systems.
