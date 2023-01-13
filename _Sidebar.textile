@@ -26,8 +26,8 @@ Lab 4
 * Subsystem Integration 
 * System Integration
 
-Lab 6
-* Subsystem Programming
+"Lab 6":https://github.com/Sontam3000/Antarikchya/wiki/Lab-6
+* "Subsystem Programming ":https://github.com/Sontam3000/Antarikchya/wiki/Lab-6
 * Embedded System programming  
 * Satellite System Programming
 
