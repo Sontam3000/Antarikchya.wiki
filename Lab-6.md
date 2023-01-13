@@ -4,7 +4,7 @@ The On-Board Computer (OBC) employed in CubeSat Educational Kit (Ecube) is ARM c
 The Ecube On-Board Computer (OBC) development environment and the setting way are introduced.
 The primary programming skills and way of programming thinking are presented and practiced.
 
-![image](https://raw.githubusercontent.com/Sontam3000/Antarikchya/main/photos/oiewjflks.png)
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/14.png)
 
 ...
 
@@ -13,6 +13,7 @@ The primary programming skills and way of programming thinking are presented and
 Introducing the ESP8266 NodeMCU
 The ESP8266 is a low-cost Wi-Fi chip developed by Espressif Systems.
 It can be used as a standalone device, or as a UART to Wi-Fi adaptor to allow other microcontrollers to connect to a Wi-Fi network. For example, you can connect an ESP8266 to an Arduino to add Wi-Fi capabilities to your Arduino board. The most practical application is using it as a standalone device.
+
 With the ESP8266, you can control inputs and outputs as you would do with an Arduino, but with Wi-Fi capabilities. This means you can bring your projects online, which is great for home automation and internet of things applications. Why is the ESP8266 so popular? Mainly for the following reasons:
 * Low-cost: you can get ESP8266 boards starting at $3 (or less) depending on the model.
 * Low-power: the ESP8266 consumes very little power when compared with other microcontrollers and can even go into deep sleep mode to consume less power;
