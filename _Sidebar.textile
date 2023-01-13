@@ -1,0 +1,33 @@
+Lab 0 
+* Introduction 
+* CubeSat 
+* CubeSat System 
+* CubeSat Subsystem
+
+Lab 1
+* Structural System Design 
+* CAD Design
+* Sketch 
+* 3D modeling
+* PCB Design 
+* Electronics Library Design 
+* Schematic Design
+* Layout design
+
+Lab 2
+* Manufacturing
+* 3D printing 
+* PCB Fabrication & Soldering
+* Building Satellite 
+* Component Testing 
+* Subsystem Integration 
+* System Integration
+
+Lab 3
+* Subsystem Programming
+* Embedded System programming  
+* Satellite System Programming
+* Satellite Mission Definition
+* Mission Implementation 
+* Data analysis and Presentation
+
