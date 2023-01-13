@@ -8,14 +8,9 @@ The primary programming skills and way of programming thinking are presented and
 
 ***
 
-
-3.0 On Board Computer (OBC)
-
 Introducing the ESP8266 NodeMCU
 The ESP8266 is a low-cost Wi-Fi chip developed by Espressif Systems.
 It can be used as a standalone device, or as a UART to Wi-Fi adaptor to allow other microcontrollers to connect to a Wi-Fi network. For example, you can connect an ESP8266 to an Arduino to add Wi-Fi capabilities to your Arduino board. The most practical application is using it as a standalone device.
-
-![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/14.png)
 
 With the ESP8266, you can control inputs and outputs as you would do with an Arduino, but with Wi-Fi capabilities. This means you can bring your projects online, which is great for home automation and internet of things applications. Why is the ESP8266 so popular? Mainly for the following reasons:
 * Low-cost: you can get ESP8266 boards starting at $3 (or less) depending on the model.
@@ -49,3 +44,15 @@ ESP8266 Technical Data
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/12.png)
 
+
+***
+
+ESP8266 Technical Data
+
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/15.png)
+
+***
+
+3.1 System Block Diagram
+
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
