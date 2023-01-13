@@ -20,8 +20,8 @@ Lab 4
 * Manufacturing
   PCB Fabrication & Soldering
 
-Lab 5
-* Building Satellite 
+"Lab 5":https://github.com/Sontam3000/Antarikchya/wiki/Lab-5
+* "Building Satellite":https://github.com/Sontam3000/Antarikchya/wiki/Lab-5 
 * Component Testing 
 * Subsystem Integration 
 * System Integration
