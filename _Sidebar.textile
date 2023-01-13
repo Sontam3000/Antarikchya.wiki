@@ -1,4 +1,4 @@
-Home
+"Home":https://github.com/Sontam3000/Antarikchya/wiki
 
 Lab 1
 * Structural System Design 
