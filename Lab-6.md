@@ -22,8 +22,6 @@ With the ESP8266, you can control inputs and outputs as you would do with an Ard
 
 ***
 
-
-# On Board Computer (OBC)
 ## ESP8266 Technical Data
 *Processor: L106 32-bit RISC microprocessor core based on the Tensilica Diamond Standard 106Micro running at 80 or 160 MHz
 * Memory:
