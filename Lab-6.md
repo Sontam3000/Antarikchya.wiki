@@ -56,3 +56,17 @@ ESP8266 Technical Data
 3.1 System Block Diagram
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
+
+***
+
+3.2 Communication Protocol Inter-Integrated Circuit(I2C protocol)
+
+The GY271, GY521, and BMP 180 sensors installed in Ecube are equipped with a Geomagnetic sensor, gyro sensor, acceleration, and Barometric Pressure sensor. GY521 is used to measure gyro and acceleration data. BMP180 is designed to accurately measure atmospheric pressure. Atmospheric pressure varies with both weather and altitude. Geomagnetic sensor: Sensor that measures the state of geomagnetism of each airframe axis.
+Angular velocity sensor: A sensor that detects the satellite's angular velocity. it is possible to measure the angular momentum around each axis.
+Acceleration sensor: Sensor that detects acceleration acting on the satellite. it is possible to measure the acceleration of each axis.
+
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
+
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/17.png)
+
+
