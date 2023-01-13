@@ -1,14 +1,14 @@
-3.0 On Board Computer (OBC)
+# 3.0 On Board Computer (OBC)
 
 The On-Board Computer (OBC) employed in CubeSat Educational Kit (Ecube) is ARM cortex Nodemcu. Its specifications are presented.
 The Ecube On-Board Computer (OBC) development environment and the setting way are introduced.
 The primary programming skills and way of programming thinking are presented and practiced.
 
-![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/14.png)
-
 ***
 
-Introducing the ESP8266 NodeMCU
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/14.png)
+
+# Introducing the ESP8266 NodeMCU
 The ESP8266 is a low-cost Wi-Fi chip developed by Espressif Systems.
 It can be used as a standalone device, or as a UART to Wi-Fi adaptor to allow other microcontrollers to connect to a Wi-Fi network. For example, you can connect an ESP8266 to an Arduino to add Wi-Fi capabilities to your Arduino board. The most practical application is using it as a standalone device.
 
@@ -23,8 +23,8 @@ With the ESP8266, you can control inputs and outputs as you would do with an Ard
 ***
 
 
-3.0 On Board Computer (OBC)
-ESP8266 Technical Data
+# 3.0 On Board Computer (OBC)
+## ESP8266 Technical Data
 *Processor: L106 32-bit RISC microprocessor core based on the Tensilica Diamond Standard 106Micro running at 80 or 160 MHz
 * Memory:
 ** 32 KiB instruction RAM
@@ -47,19 +47,19 @@ ESP8266 Technical Data
 
 ***
 
-ESP8266 Technical Data
+## ESP8266 Technical Data
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/15.png)
 
 ***
 
-3.1 System Block Diagram
+# 3.1 System Block Diagram
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
 
 ***
 
-3.2 Communication Protocol Inter-Integrated Circuit(I2C protocol)
+# 3.2 Communication Protocol Inter-Integrated Circuit(I2C protocol)
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/16.png)
 The GY271, GY521, and BMP 180 sensors installed in Ecube are equipped with a Geomagnetic sensor, gyro sensor, acceleration, and Barometric Pressure sensor. GY521 is used to measure gyro and acceleration data. BMP180 is designed to accurately measure atmospheric pressure. Atmospheric pressure varies with both weather and altitude. Geomagnetic sensor: Sensor that measures the state of geomagnetism of each airframe axis.
 Angular velocity sensor: A sensor that detects the satellite's angular velocity. it is possible to measure the angular momentum around each axis.
@@ -75,7 +75,7 @@ The serial clock(SCL) is basically supplied from the master. the slave input and
 ***
 
 
-3.3 Communication Protocol Universal Asynchronous Receiver Transmitter(UART Protocol)
+# 3.3 Communication Protocol Universal Asynchronous Receiver Transmitter(UART Protocol)
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/18.png)
 
@@ -85,11 +85,11 @@ UART is a method of transmitting and receiving data in synchronization with the 
 
 ***
 
-3.4.1 Interfacing with GY521
+# 3.4.1 Interfacing with GY521
 
 The (GY521)MPU-6050 IMU (Inertial Measurement Unit) is a 3-axis accelerometer and 3-axis gyroscope sensor. The accelerometer measures the gravitational acceleration and the gyroscope measures the rotational velocity. Additionally, this module also measures temperature. This sensor is ideal to determine the orientation of a moving object.
 
-Introducing the MPU-6050 Gyroscope Accelerometer Sensor
+## Introducing the MPU-6050 Gyroscope Accelerometer Sensor
 
 The MPU-6050 is a module with a 3-axis accelerometer and a 3-axis gyroscope.
 The gyroscope measures rotational velocity (rad/s), this is the change of the angular position over time along the X, Y, and Z axis (roll, pitch, and yaw). This allows us to determine the orientation of an object.
@@ -98,14 +98,6 @@ The gyroscope measures rotational velocity (rad/s), this is the change of the an
 
 The accelerometer measures acceleration (rate of change of the object’s velocity). It senses static forces like gravity (9.8m/s2) or dynamic forces like vibrations or movement. The MPU-6050 measures acceleration over the X, Y, and Z axis. Ideally, in a static object the acceleration over the Z axis is equal to the gravitational force, and it should be zero on the X and Y axis.
 Using the values from the accelerometer, it is possible to calculate the roll and pitch angles using trigonometry. However, it is not possible to calculate the yaw. We can combine the information from both sensors to get more accurate information about the sensor orientation.
-
-![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/21.png)
-
-# 3.4.1 Interfacing with GY521
-
-## MPU-6050 Pinout
-
-Here’s the pinout for the MPU-6050 sensor module.
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/21.png)
 
