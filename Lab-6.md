@@ -65,7 +65,7 @@ The GY271, GY521, and BMP 180 sensors installed in Ecube are equipped with a Geo
 Angular velocity sensor: A sensor that detects the satellite's angular velocity. it is possible to measure the angular momentum around each axis.
 Acceleration sensor: Sensor that detects acceleration acting on the satellite. it is possible to measure the acceleration of each axis.
 
-![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/11.png)
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/16.png)
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/17.png)
 
 In Ecube, acceleration, angular velocity, and geomagnetic data are acquired using a communication protocol called I2C communication.
