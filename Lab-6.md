@@ -6,7 +6,8 @@ The primary programming skills and way of programming thinking are presented and
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/14.png)
 
-...
+***
+
 
 3.0 On Board Computer (OBC)
 
@@ -22,6 +23,10 @@ With the ESP8266, you can control inputs and outputs as you would do with an Ard
 * Wi-Fi: the ESP8266 can generate its own Wi-Fi network (access point) or connect to other Wi-Fi networks (station) to get access to the internet. This means the ESP8266 can access online services to make HTTP requests or save data to the cloud, for example. It can also act as a web server so that you can access it using a web browser and be able to control and monitor your boards remotely.
 * Compatible with the Arduino “programming language”: those that are already familiar with programming the Arduino board, were happy to know that they can program the ESP8266 in the Arduino style.
 * Compatible with MicroPython: you can program the ESP8266 with MicroPython firmware, which is a re-implementation of Python 3 targeted for microcontrollers and embedded systems.
+
+
+***
+
 
 3.0 On Board Computer (OBC)
 ESP8266 Technical Data
