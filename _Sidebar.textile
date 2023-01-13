@@ -13,8 +13,7 @@ Lab 2
 * Layout design
 
 Lab 3
-* Manufacturing
-  3D printing 
+* "Manufacturing - 3D printing":https://github.com/Sontam3000/Antarikchya/wiki/Lab-6
 
 Lab 4
 * Manufacturing
