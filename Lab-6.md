@@ -98,4 +98,14 @@ The gyroscope measures rotational velocity (rad/s), this is the change of the an
 
 The accelerometer measures acceleration (rate of change of the object’s velocity). It senses static forces like gravity (9.8m/s2) or dynamic forces like vibrations or movement. The MPU-6050 measures acceleration over the X, Y, and Z axis. Ideally, in a static object the acceleration over the Z axis is equal to the gravitational force, and it should be zero on the X and Y axis.
 Using the values from the accelerometer, it is possible to calculate the roll and pitch angles using trigonometry. However, it is not possible to calculate the yaw. We can combine the information from both sensors to get more accurate information about the sensor orientation.
+
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/21.png)
+
+# 3.4.1 Interfacing with GY521
+
+## MPU-6050 Pinout
+
+Here’s the pinout for the MPU-6050 sensor module.
+
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/21.png)
+
