@@ -60,12 +60,10 @@ ESP8266 Technical Data
 ***
 
 3.2 Communication Protocol Inter-Integrated Circuit(I2C protocol)
-
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/16.png)
 The GY271, GY521, and BMP 180 sensors installed in Ecube are equipped with a Geomagnetic sensor, gyro sensor, acceleration, and Barometric Pressure sensor. GY521 is used to measure gyro and acceleration data. BMP180 is designed to accurately measure atmospheric pressure. Atmospheric pressure varies with both weather and altitude. Geomagnetic sensor: Sensor that measures the state of geomagnetism of each airframe axis.
 Angular velocity sensor: A sensor that detects the satellite's angular velocity. it is possible to measure the angular momentum around each axis.
 Acceleration sensor: Sensor that detects acceleration acting on the satellite. it is possible to measure the acceleration of each axis.
-
-![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/16.png)
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/17.png)
 
@@ -98,6 +96,6 @@ The gyroscope measures rotational velocity (rad/s), this is the change of the an
 
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/20.png)
 
-The accelerometer measures acceleration (rate of change of the object’s velocity). It senses static forces like gravity (9.8m/s2) or dynamic forces like vibrations or movement. The MPU-6050 measures acceleration over the X, Y and Z axis. Ideally, in a static object the acceleration over the Z axis is equal to the gravitational force, and it should be zero on the X and Y axis.
+The accelerometer measures acceleration (rate of change of the object’s velocity). It senses static forces like gravity (9.8m/s2) or dynamic forces like vibrations or movement. The MPU-6050 measures acceleration over the X, Y, and Z axis. Ideally, in a static object the acceleration over the Z axis is equal to the gravitational force, and it should be zero on the X and Y axis.
 Using the values from the accelerometer, it is possible to calculate the roll and pitch angles using trigonometry. However, it is not possible to calculate the yaw. We can combine the information from both sensors to get more accurate information about the sensor orientation.
 ![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/21.png)
