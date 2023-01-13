@@ -47,3 +47,5 @@ ESP8266 Technical Data
 * UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 * 10-bit ADC (successive approximation ADC)
 
+![image](https://github.com/Sontam3000/Antarikchya/blob/main/photos/12.png)
+
