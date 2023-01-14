@@ -26,7 +26,7 @@ While designing satellite structures, we need to ensure they can fulfil their fu
 ![](https://github.com/Sontam3000/Antarikchya/blob/main/3d%20printing/52.png)
 
 ### SHAPE AND SIZE REQUIRED OF THE STRUCTURE:
-The term cube satellite is self-explanatory to the shape of the structure in its entirety. The size of the 1U cube satellite is 10cmX10cmX10cm, set by the international standard. However, the height may go up to but not exceed 13cm. 
+The term cube satellite is self-explanatory to the shape of the structure in its entirety. The size of the 1U cube satellite is 10cmX10cmX10cm, set by the international standard. However, the height may go up to but not exceed 13.5cm. 
 
 ![](https://github.com/Sontam3000/Antarikchya/blob/main/3d%20printing/53.png)
 
